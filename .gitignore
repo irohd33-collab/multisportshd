@@ -17,3 +17,5 @@ android/app/build/
 .cache/
 .npm/
 .cache/
+
+/.*-ai-release.tar
